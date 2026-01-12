@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.20)
+project(VectorMath)
+set(EXECUTABLE_OUTPUT_PATH ${CMAKE_SOURCE_DIR}/build)
+include_directories(${CMAKE_SOURCE_DIR}/header)
+add_executable(VectorMath source/main.cpp source/vecmath.cpp)
